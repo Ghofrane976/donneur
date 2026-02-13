@@ -1,0 +1,136 @@
+.associations-page-container {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #e0f7ff 0%, #b3e5fc 100%);
+  min-height: 100vh;
+}
+
+.associations-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #0277bd;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  font-weight: 700;
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #0288d1;
+  margin-top: 50px;
+}
+
+.associations-horizontal-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.association-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(2, 119, 189, 0.15);
+  padding: 25px;
+  width: 320px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #81d4fa;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.association-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(2, 119, 189, 0.3);
+  border-color: #0288d1;
+}
+
+.card-header {
+  border-bottom: 2px solid #b3e5fc;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.card-header h3 {
+  color: #0277bd;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.card-body {
+  flex-grow: 1;
+  margin-bottom: 15px;
+}
+
+.card-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  font-size: 1rem;
+  margin: 12px 0;
+  padding: 8px;
+  background: #e1f5fe;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.card-info:hover {
+  background: #b3e5fc;
+}
+
+.card-info .icon {
+  font-size: 1.2rem;
+}
+
+.card-footer {
+  text-align: right;
+  padding-top: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.view-details {
+  color: #0288d1;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.association-card:hover .view-details {
+  color: #01579b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .associations-horizontal-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .association-card {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .associations-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .associations-title {
+    font-size: 1.6rem;
+  }
+
+  .card-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .card-info {
+    font-size: 0.9rem;
+  }
+}
